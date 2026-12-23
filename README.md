@@ -50,7 +50,3 @@ npm run test:e2e     # Playwright, run `npm run build` first; needs `npx playwri
 ```
 
 `npm run quality:fast` stops before the production build. A pre-commit hook runs ESLint with autofix and Prettier on staged files, so the format check does not fail after the push.
-
-## Deploy
-
-The production build is `next build`. On Vercel, leave the framework preset as Next.js and do not add environment variables. Pushing to `main` also runs the quality workflow in GitHub Actions.
