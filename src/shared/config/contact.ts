@@ -8,7 +8,8 @@ export const contactChannels = {
     id: 'email',
     label: 'Email',
     value: emailAddress,
-    href: `mailto:${emailAddress}?subject=${encodeURIComponent(emailSubject)}`,
+    href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(emailAddress)}&su=${encodeURIComponent(emailSubject)}`,
+    external: true,
   },
   telegram: {
     id: 'telegram',
