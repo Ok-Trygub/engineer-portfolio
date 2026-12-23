@@ -19,8 +19,9 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: { default: 'Developer portfolio', template: '%s | Developer portfolio' },
-  description: 'Personal developer portfolio with selected work, background, and contact details.',
+  title: { default: "Developer's portfolio", template: '%s | Developer portfolio' },
+  description:
+    "Personal developer's portfolio with selected work, background, and contact details.",
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
