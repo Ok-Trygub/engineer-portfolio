@@ -1,0 +1,68 @@
+.code {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  overflow: hidden;
+  counter-reset: editor-line;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.625rem;
+}
+
+.code code {
+  font: inherit;
+}
+
+.line {
+  display: flex;
+  height: 1.625rem;
+  white-space: pre;
+  counter-increment: editor-line;
+}
+
+.line::before {
+  content: counter(editor-line);
+  flex: none;
+  width: 2ch;
+  margin-right: 1.25rem;
+  color: var(--color-code-muted);
+  text-align: right;
+  user-select: none;
+}
+
+.text {
+  flex: none;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .line::before {
+    animation: line-number 1ms var(--line-delay) backwards;
+  }
+
+  .text {
+    width: calc(var(--line-length) * 1ch);
+    animation:
+      typing var(--line-duration) steps(var(--line-length)) var(--line-delay) backwards,
+      caret var(--line-duration) var(--line-delay);
+  }
+}
+
+@keyframes line-number {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+}
+
+@keyframes caret {
+  from,
+  to {
+    box-shadow: 1px 0 var(--color-code-property);
+  }
+}

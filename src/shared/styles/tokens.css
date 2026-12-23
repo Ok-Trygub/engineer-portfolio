@@ -1,0 +1,80 @@
+@theme static {
+  --color-canvas: #070b14;
+  --color-surface: #141e31;
+  --color-elevated: rgb(255 255 255 / 0.06);
+  --color-menu: #101a2b;
+  --color-line: rgb(255 255 255 / 0.14);
+
+  --color-text: #f4f6f8;
+  --color-text-secondary: var(--color-text-muted);
+  --color-text-muted: #b3bfd0;
+
+  --color-sidebar: rgb(20 31 52 / 0.7);
+  --color-sidebar-text: var(--color-text);
+  --color-sidebar-muted: var(--color-text-secondary);
+
+  --color-accent: #5cffc4;
+  --color-accent-hover: #8affd6;
+  --color-on-accent: #06101c;
+  --color-secondary: var(--color-accent);
+  --color-sky: #4cc3ff;
+  --color-violet: #a58bff;
+  --color-code-background: #0d1526;
+  --color-code-keyword: #b9a0ff;
+  --color-code-muted: #7587a6;
+  --color-code-name: var(--color-accent);
+  --color-code-property: #62c0ff;
+  --color-code-string: #ffffff;
+  --color-glow: color-mix(in srgb, var(--color-accent) 22%, transparent);
+
+  --gradient-accent: linear-gradient(
+    100deg,
+    var(--color-accent),
+    var(--color-sky) 55%,
+    var(--color-violet)
+  );
+
+  --font-sans: var(--font-outfit);
+  --font-display: var(--font-syne);
+
+  --text-name: calc(var(--sidebar-unit) * 36);
+  --text-name--line-height: 1.15;
+  --text-sidebar-size: calc(var(--sidebar-unit) * 20);
+  --text-sidebar-size--line-height: 1.2;
+  --text-sidebar-role: calc(var(--sidebar-unit) * 16);
+  --text-sidebar-role--line-height: 1.35;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-content-title: clamp(2rem, 2.6vw, 2.5rem);
+  --text-content-title--line-height: 0.95;
+  --text-content-heading: var(--text-content-title);
+  --text-content-heading--line-height: 1;
+  --text-content-label: 13px;
+  --text-content-label--line-height: 1.3;
+  --text-about: 18px;
+  --text-about--line-height: 1.45;
+
+  --spacing-sidebar: 300px;
+  --spacing-sidebar-offset: max(20px, (100vw - 1290px) / 2);
+  --spacing-content-offset: calc(var(--spacing-sidebar-offset) + var(--spacing-sidebar));
+  --spacing-main: min(1290px - var(--spacing-sidebar), 100vw - var(--spacing-content-offset));
+  --spacing-avatar: calc(var(--sidebar-unit) * 210);
+  --spacing-avatar-height: calc(var(--sidebar-unit) * 180);
+  --spacing-icon-button: calc(var(--sidebar-unit) * 40);
+  --spacing-menu-button: 50px;
+  --spacing-cv-button: calc(var(--sidebar-unit) * 60);
+  --spacing-about-icon: 22px;
+  --spacing-sidebar-nav-icon: calc(var(--sidebar-unit) * 20);
+
+  --radius-pill: 30px;
+  --radius-circle: 50%;
+  --radius-plate: 28px;
+}
+
+:root {
+  --sidebar-unit: 1px;
+
+  @media (width >= 48rem) {
+    --sidebar-unit: clamp(0.6px, (100dvh - 48px) / 814, 1px);
+  }
+}
